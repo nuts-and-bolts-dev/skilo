@@ -11,7 +11,7 @@ Skilo is a CLI tool for developing [Agent Skills](https://agentskills.io/specifi
 ## Installation
 
 ```bash
-curl -sSfL https://raw.githubusercontent.com/manuelmauro/skilo/main/install.sh | sh
+curl -sSfL https://raw.githubusercontent.com/nuts-and-bolts-dev/skilo/main/install.sh | sh
 ```
 
 ## Quick Start
@@ -134,6 +134,6 @@ Skilo enforces these rules (configure in `.skilorc.toml`):
 ```yaml
 - name: Validate skills
   run: |
-    curl -sSfL https://raw.githubusercontent.com/manuelmauro/skilo/main/install.sh | sh
+    curl -sSfL https://raw.githubusercontent.com/nuts-and-bolts-dev/skilo/main/install.sh | sh
     skilo check --strict skills/
 ```

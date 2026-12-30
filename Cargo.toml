@@ -7,8 +7,8 @@ description = "CLI tool for Agent Skills development"
 license = "MIT OR Apache-2.0"
 keywords = ["agent", "skills", "cli", "ai"]
 categories = ["command-line-utilities", "development-tools"]
-repository = "https://github.com/manuelmauro/skilo"
-homepage = "https://github.com/manuelmauro/skilo"
+repository = "https://github.com/nuts-and-bolts-dev/skilo"
+homepage = "https://github.com/nuts-and-bolts-dev/skilo"
 readme = "README.md"
 
 [lints.rust]
