@@ -1,5 +1,5 @@
 # Skilo configuration file
-# https://github.com/manuelmauro/skilo
+# https://github.com/nuts-and-bolts-dev/skilo
 
 [lint]
 strict = false

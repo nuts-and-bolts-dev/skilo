@@ -2,14 +2,14 @@
 # shellcheck shell=sh
 #
 # Skilo install script
-# Run with: curl -sSfL https://raw.githubusercontent.com/manuelmauro/skilo/main/install.sh | sh
+# Run with: curl -sSfL https://raw.githubusercontent.com/nuts-and-bolts-dev/skilo/main/install.sh | sh
 #
 # This script installs skilo to ~/.cargo/bin (if cargo is available) or ~/.local/bin
 # It will attempt to download a pre-built binary first, falling back to cargo install
 
 set -e
 
-REPO="manuelmauro/skilo"
+REPO="nuts-and-bolts-dev/skilo"
 BINARY_NAME="skilo"
 
 # Colors for output (only if terminal supports it)

@@ -1,6 +1,6 @@
 # skilo
 
-[![CI](https://github.com/manuelmauro/skilo/actions/workflows/ci.yml/badge.svg)](https://github.com/manuelmauro/skilo/actions/workflows/ci.yml)
+[![CI](https://github.com/nuts-and-bolts-dev/skilo/actions/workflows/ci.yml/badge.svg)](https://github.com/nuts-and-bolts-dev/skilo/actions/workflows/ci.yml)
 [![Crates.io](https://img.shields.io/crates/v/skilo.svg)](https://crates.io/crates/skilo)
 
 A CLI tool for [Agent Skills](https://agentskills.io/specification) development.
@@ -9,7 +9,7 @@ A CLI tool for [Agent Skills](https://agentskills.io/specification) development.
 
 ```bash
 # Quick install
-curl -sSfL https://raw.githubusercontent.com/manuelmauro/skilo/main/install.sh | sh
+curl -sSfL https://raw.githubusercontent.com/nuts-and-bolts-dev/skilo/main/install.sh | sh
 
 # Or from crates.io
 cargo install skilo
@@ -33,7 +33,7 @@ Run `skilo -h` for all commands and options.
 Install the use-skilo skill to teach your AI assistant how to use skilo:
 
 ```bash
-skilo add manuelmauro/skilo --skill use-skilo
+skilo add nuts-and-bolts-dev/skilo --skill use-skilo
 ```
 
 ## Commands
@@ -158,7 +158,7 @@ skilo self completions fish | source
 ```yaml
 - name: Validate skills
   run: |
-    curl -sSfL https://raw.githubusercontent.com/manuelmauro/skilo/main/install.sh | sh
+    curl -sSfL https://raw.githubusercontent.com/nuts-and-bolts-dev/skilo/main/install.sh | sh
     skilo check --strict .
 ```
 

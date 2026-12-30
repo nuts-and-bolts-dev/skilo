@@ -9,7 +9,8 @@ use std::env;
 use std::fs::{self, File};
 use std::io::{self, Read, Write};
 
-const GITHUB_API_URL: &str = "https://api.github.com/repos/manuelmauro/skilo/releases/latest";
+const GITHUB_API_URL: &str =
+    "https://api.github.com/repos/nuts-and-bolts-dev/skilo/releases/latest";
 const USER_AGENT: &str = concat!("skilo/", env!("CARGO_PKG_VERSION"));
 
 /// GitHub release response structure.

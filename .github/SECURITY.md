@@ -3,7 +3,7 @@
 ## Supported Versions
 
 skilo is distributed on [crates.io](https://crates.io/crates/skilo) and as
-prebuilt binaries via [GitHub Releases](https://github.com/manuelmauro/skilo/releases).
+prebuilt binaries via [GitHub Releases](https://github.com/nuts-and-bolts-dev/skilo/releases).
 Security fixes are released against the latest published version.
 
 | Version | Supported          |
@@ -19,7 +19,7 @@ already be available.
 **Please do not open a public issue for security vulnerabilities.**
 
 Report privately using GitHub's **"Report a vulnerability"** button on the
-[Security Advisories page](https://github.com/manuelmauro/skilo/security/advisories/new).
+[Security Advisories page](https://github.com/nuts-and-bolts-dev/skilo/security/advisories/new).
 This opens a private advisory visible only to the maintainers and you, where we
 can discuss and coordinate a fix.
 
@@ -41,7 +41,7 @@ including real secrets.
 - **Coordinated disclosure**: we will work with you on a fix and agree on a
   disclosure timeline before any public announcement.
 - **Credit**: with your permission, we will credit you in the release notes and
-  the published [GitHub Security Advisory](https://github.com/manuelmauro/skilo/security/advisories)
+  the published [GitHub Security Advisory](https://github.com/nuts-and-bolts-dev/skilo/security/advisories)
   (and a [RustSec advisory](https://rustsec.org/), where applicable).
 
 ## Scope
